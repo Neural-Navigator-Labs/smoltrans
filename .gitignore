@@ -1,0 +1,60 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
+.env/
+# other common names
+lib/
+bin/
+include/
+share/
+
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+.idea/  # For PyCharm/IntelliJ
+.vscode/ # For VS Code (optional, as some settings are useful to commit)
+*.swp   # For Vim
+
+# Data and model checkpoints
+data/
+checkpoints/
+results/
+runs/
+logs/
+
+# Model weights and serialized files
+*.pth
+*.pt
+*.ckpt
+*.tar
+
+# Other generated outputs
+outputs/
+
+# Visualization files
+vis/
+dataloader_vis/
