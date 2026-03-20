@@ -58,3 +58,5 @@ outputs/
 # Visualization files
 vis/
 dataloader_vis/
+
+models/
