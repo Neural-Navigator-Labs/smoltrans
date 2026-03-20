@@ -5,7 +5,7 @@ import math
 import argparse
 import torch
 import torch.nn as nn
-import tiktoken
+# import tiktoken
 from safetensors.torch import load_file
 import torch
 from torch import nn
